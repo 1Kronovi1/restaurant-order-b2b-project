@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "mesa": "Mesa 3",
+    "mesa": "3",
     "cliente": "Marcos Silva",
     "item": "Espetinho de carne",
     "quantidade": 3,
@@ -9,7 +9,7 @@
   },
   {
     "id": 2,
-    "mesa": "Mesa 1",
+    "mesa": "1",
     "cliente": "Ana Paula",
     "item": "Tapioca",
     "quantidade": 1,
@@ -17,7 +17,7 @@
   },
   {
     "id": 3,
-    "mesa": "Mesa 5",
+    "mesa": "5",
     "cliente": "João Pedro",
     "item": "Suco de caju",
     "quantidade": 2,
@@ -40,7 +40,7 @@
     "status": "entregue"
   },
   {
-    "mesa": "Mesa 2",
+    "mesa": "2",
     "cliente": "Maria",
     "item": "Espetinho de frango",
     "quantidade": 2,

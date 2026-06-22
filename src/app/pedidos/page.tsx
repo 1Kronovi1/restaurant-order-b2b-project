@@ -84,7 +84,7 @@ export default function PedidosPage() {
               <TableBody>
                 {pedidos.map((pedido) => (
                   <TableRow key={pedido.id} className="hover:bg-slate-50">
-                    <TableCell className="font-medium">{pedido.mesa}</TableCell>
+                    <TableCell className="font-medium">Mesa: {pedido.mesa}</TableCell>
                     <TableCell>{pedido.cliente}</TableCell>
                     <TableCell>{pedido.item}</TableCell>
                     <TableCell>{pedido.quantidade}</TableCell>
